@@ -8,9 +8,7 @@ A plataforma visa otimizar o cadastro, controle de usuários, administração de
 ---
 
 ## Contextualização
-Com o crescente número de startups e a necessidade de uma gestão ágil e segura, tornou-se essencial criar uma solução que centralize a administração de informações de usuários e startups. 
-
-Nosso sistema proporciona uma experiência intuitiva e prática para controle total sobre o cadastro de usuários, startups e suas interações, garantindo um gerenciamento eficiente e seguro.
+Com o crescente número de startups e a necessidade de uma gestão ágil e segura, tornou-se essencial criar uma solução que centralize a administração de informações de usuários e startups. Nosso sistema proporciona uma experiência intuitiva e prática para controle total sobre o cadastro de usuários, startups e suas interações, garantindo um gerenciamento eficiente e seguro.
 
 ---
 
