@@ -28,5 +28,15 @@ O **Sistema de Gerenciamento de Startups** oferece um conjunto robusto de funcio
 - **Segurança**: Validação de dados em tempo real, garantindo segurança e integridade das informações cadastradas.
 - **Fóruns de Comunicação**: Ambiente colaborativo onde startups podem interagir, com moderação por parte dos administradores.
 
+---
+
+## Tecnologias utilizadas
+- **HTML 5**
+- **CSS 3**
+- **ECMAScript**
+- **PHP 8.3**
+
 Nosso sistema foi desenvolvido com foco na usabilidade, segurança e escalabilidade, garantindo que tanto o administrador quanto os usuários tenham uma experiência fluida e eficiente.
+
+---
 
