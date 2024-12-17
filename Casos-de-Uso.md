@@ -314,65 +314,92 @@
 - Devem existir startups cadastradas no sistema para o envio de avisos.
 
 **Resultados Esperados**
-
 - O aviso é criado e, caso especificado, enviado para as startups selecionadas.
 - As informações do aviso ficam armazenadas para referência futura.
 
 **Requisitos e Restrições**
-
 - O título e a descrição do aviso são obrigatórios e devem respeitar um limite máximo de caracteres.
 - O sistema deve garantir que startups específicas só recebam o aviso se explicitamente selecionadas.
 - O envio deve ser registrado no histórico de comunicação do sistema.
 
 ---
 
-## Gerenciar Fórum de Comunicação
+## Gerenciar Fórum Automático para Comunicação Administrador-Startup
 
-**Descrição**: Este caso de uso descreve o processo o qual permite ao administrador e às startups interagirem por meio de fóruns criados automaticamente durante o cadastro de startups, com a possibilidade de habilitar a comunicação entre mais startups com criação de novo fórum, a critério do administrador.
+**Descrição**: Este caso de uso descreve o processo pelo qual o sistema cria automaticamente fóruns para permitir a interação entre o administrador e cada startup no momento do cadastro.
 
-**Objetivo**: Facilitar a comunicação entre o administrador e startups, e, opcionalmente, promover a troca de informações entre startups em novo espaço.
+**Objetivo**: Facilitar a comunicação individual entre o administrador e cada startup.
+
+**Atores Envolvidos**
+- **Administrador**
+- **Startup**
+
+**Fluxo Principal**
+1. O administrador faz login no sistema e acessa o painel principal.
+2. O administrador acessa a aba "Fórum" no menu principal.
+3. O administrador visualiza os fóruns existentes, organizados por startup.
+4. O administrador seleciona um fórum específico para gerenciar:
+- Visualização de mensagens trocadas.
+- Envio de mensagens ou anexos à startup.
+5. O sistema registra todas as interações no histórico do fórum.
+
+**Fluxos Alternativos**
+
+**Cancelamento de Ação**
+1. O administrador opta por cancelar as alterações antes de salvar.
+2. O sistema mantém a configuração original.
+
+**Pré-requisitos**
+- As startups envolvidas devem estar cadastradas no sistema.
+- O administrador deve estar autenticado no sistema.
+
+**Resultados Esperados**
+- Fóruns são criados automaticamente ao cadastrar startups.
+- O administrador e startups podem interagir no fórum com segurança.
+
+**Requisitos e Restrições**
+- A troca de mensagens no fórum deve ser monitorada e registrada para auditoria.
+- Anexos compartilhados no fórum devem ser validados quanto à segurança e tamanho permitido.
+
+---
+
+## Criar Novo Fórum para Comunicação Entre Múltiplas Startups
+
+**Descrição**: Este caso de uso descreve o processo de criação de fóruns que permitem a interação entre o administrador e um grupo de startups, com a possibilidade de habilitar a comunicação entre startups.
+
+**Objetivo**: Estabelecer um espaço de comunicação coletiva entre o administrador e startups, promovendo a troca de informações entre startups, se permitido.
 
 **Atores Envolvidos**
 - **Administrador**
 - **Startups**
 
 **Fluxo Principal**
-
 1. O administrador faz login no sistema e acessa o painel principal.
 2. O administrador acessa a aba "Fórum" no menu principal.
-3. O administrador visualiza os fóruns existentes, listados por startup.
-4. O Administrador seleciona um fórum específico para gerenciar:
-- Visualizar mensagens trocadas.
-- Enviar mensagens ou anexos à startup.
-5. O Administrador pode criar novo fórum a fim de estabelecer comunicação entre mais startups:
-- Seleciona o ícone "+ novo Fórum".
-- Dá nome ao fórum no campo “Nome do Fórum” (obrigatório).
-- Define se manda para todas as Startups (sim ou não).
+3. O administrador seleciona o ícone "+ novo Fórum".
+4. O administrador preenche o campo “Nome do Fórum” (obrigatório).
+5. O administrador define se o fórum será enviado para todas as startups ou apenas para um grupo específico.
 6. Caso habilitada, as startups podem interagir entre si no fórum designado.
 7. O sistema registra todas as interações no histórico do fórum.
 
 **Fluxos Alternativos**
 
 **Cancelamento de Ação**
-
-1. O administrador opta por cancelar as alterações antes de salvar.
-2. O sistema mantém a configuração original.
+1. O administrador opta por cancelar a criação do fórum antes de salvar.
+2. O sistema não cria o fórum.
 
 **Pré-requisitos**
-
-- As startups envolvidas devem estar cadastrada no sistema.
+- As startups envolvidas devem estar cadastradas no sistema.
 - O administrador deve estar autenticado no sistema.
 
 **Resultados Esperados**
-
-- Fóruns são criados automaticamente ao cadastrar startups.
-- O administrador e startups podem interagir no fórum com segurança.
+- O novo fórum é criado com sucesso, de acordo com as configurações definidas pelo administrador.
+- Startups podem interagir entre si no fórum apenas com a aprovação do administrador.
 
 **Requisitos e Restrições**
-
-- Comunicação entre startups é habilitada somente com a aprovação do administrador.
 - O administrador deve ter permissão para moderar ou encerrar discussões.
 - Startups só podem acessar fóruns onde foram explicitamente adicionadas.
+- A troca de mensagens no fórum deve ser monitorada e registrada para auditoria.
 - Anexos compartilhados no fórum devem ser validados quanto à segurança e tamanho permitido.
 
 ---
