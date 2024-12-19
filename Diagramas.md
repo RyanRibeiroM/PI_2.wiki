@@ -1,5 +1,8 @@
 ## Diagrama de classes 
 ![Diagrama de classes](https://github.com/RyanRibeiroM/PI_2/blob/main/assets/images/imagens_wiki/diagramaClasse.png)
+
+## Artefato
+![Diagrama de classes](https://github.com/RyanRibeiroM/PI_2/blob/main/assets/images/imagens_wiki/artefato.png)
 ## Diagramas de sequência
 
 ### Caso de uso: Cadastrar Novo Usuário no Sistema
